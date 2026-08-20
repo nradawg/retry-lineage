@@ -1,0 +1,17 @@
+{
+  "name": "retry-lineage",
+  "version": "0.1.0",
+  "description": "An attempt baton that caps total retries across a whole call chain, so stacked per-layer retry policies cannot multiply into a retry storm.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run --no-file-parallelism" },
+  "keywords": ["retry", "retry-storm", "retry-budget", "resilience", "microservices", "distributed-systems", "fault-tolerance"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/retry-lineage.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
